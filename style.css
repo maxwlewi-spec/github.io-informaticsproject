@@ -19,7 +19,7 @@ h1 {
 
 /* Other Headings */
 h2 {
-    color: #1e3a5f;
+    color: #F52727;
     border-bottom: 3px solid #1e3a5f;
     padding-bottom: 5px;
 }
@@ -33,14 +33,14 @@ h3, h4 {
 p {
     background-color: white;
     padding: 15px;
-    border: 2px solid #b5c5d6;
+    border: 2px solid #2779F5;
     border-radius: 5px;
 }
 
 /* Hobbies List */
 ul {
     background-color: white;
-    border: 2px solid #1e3a5f;
+    border: 2px solid #F52727;
     padding: 25px 40px;
     width: 250px;
 }
@@ -51,7 +51,7 @@ li {
 
 /* Interesting Facts */
 details {
-    background-color: #d2dfed;
+    background-color: #BBEAFC;
     border: 2px solid #1e3a5f;
     padding: 15px;
     margin: 15px 0;
@@ -62,27 +62,20 @@ summary {
     cursor: pointer;
 }
 
-/* Images */
-img {
-    border: 5px solid #1e3a5f;
-    padding: 5px;
-    background-color: white;
-    margin: 10px 0;
-}
 
 /* Music Composition */
 iframe {
-    border: 5px solid #1e3a5f;
+    border: 5px solid #FAD68F;
     background-color: white;
     margin: 10px 0;
 }
 
 /* Links */
 a {
-    color: #1e3a5f;
+    color: #080707;
     font-weight: bold;
 }
 
 a:hover {
-    color: #d35400;
+    color: #FFFFF;
 }
